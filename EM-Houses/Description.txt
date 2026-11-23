@@ -1,0 +1,55 @@
+This is a set of wood-framed (Lehmfachwerk) and plain houses.
+
+It contains 14 houses with a total of:
+
+14 (versions) * 2 (roof styles) + 2 (10 and 13 have 3 roof styles) * 2 (window versions) * 2 (with and without wood-frame) =
+
+[h1] 120 HOUSES!!! [/h1]
+
+Due to that I [u]really recommend[/u] you use the provided custom drawers.
+You can download the .KEA files [url=https://github.com/Joblogh/Rolling-Line-Mods/tree/main/EM-Houses]  here [/url]
+and put them into your
+[code]"C:\Program Files (x86)\Steam\steamapps\common\Rolling Line\Modding\custom drawers"[/code]
+folder.
+
+
+They all have snapping points at both ends (with rotated versions each to avoid the "having to use the F tool to rotate bc it placed it the wrong way" [i] which also cause you to be able to flip it into the house you are snapping to, but hey the Vanilla fences do that too [/i])
+
+[h2] Multi-Paint-Slots [/h2]
+[olist]
+[*] Walls
+[*] Roof
+[*] Foundation
+[*] Windows (glass)
+[*] Windowframes
+[*] Doors
+[*] Details (wood frame)
+[/olist]
+
+[h2] Angles [/h2]
+[olist]
+[*] 0°
+[*] 0°
+[*] 0°
+[*] 0°
+[*] 0°
+[*] 90°
+[*] 45°
+[*] 30°
+[*] 45°
+[*] 90°
+[*] 90°
+[*] 0°
+[*] 0°
+[*] 0°
+[/olist]
+
+[h2] Future Plans [/h2]
+I want to at some point make a version with a 1900-1920 style detail [i](so like the stucco window frames)[/i]
+
+
+feel free to suggest stuff, but rn I dont want to work on this further, so it'll be a bit.
+maybe I could put the .BLEND file up on github or so and people could contribute idk. . .
+
+if you want to know something about it, just shoot me a DM on Discord
+
